@@ -143,8 +143,7 @@ This project helps students understand:
 
 ## Credits
 
-Initial development: 25th batch of CSE, University of Dhaka
-Mehedi Hasan sakib: csedu 28 batch
+Mehedi Hasan sakib: CSE, University of Dhaka
 
 ## License
 
